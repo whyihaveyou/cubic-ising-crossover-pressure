@@ -1,5 +1,7 @@
 # The pressure of weakly coupled critical Ising planes
 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25263755.svg)](https://doi.org/10.5281/zenodo.25263755)
 **Manuscript completed 22 November 2026.** Author: Zhongpu Qiu.
 
 ## Theorem 1 — the 8/7 interplane pressure law
