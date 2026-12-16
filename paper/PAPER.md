@@ -6,6 +6,10 @@
 
 Consider the dimensionless thermodynamic pressure per spin of the zero-field nearest-neighbour Ising ferromagnet on the simple cubic lattice. Fix the planar couplings \(K_x,K_y\) on the rectangular Ising critical curve and send the interplane coupling \(s\) to zero. The \(8/7\) power predicted by Harbus, Hankey, Stanley and Chang has a finite, strictly positive lattice amplitude \(A(K_x,K_y)\). Its seventh power, relative to the square-plane value, is \((\sinh 2K_x+\sinh 2K_y)/2\). For square critical planes \(0.747017<A_{\rm iso}<2.580\). The proof compares finite stacks with the bulk and controls the change of horizontal boundary condition on the scale \(|s|^{-4/7}\). At every fixed finite pair of ferromagnetic planar couplings, a local bond estimate gives the two one-sided pressure derivatives at \(s=0\). They equal the signed square of the planar spontaneous magnetization. The same squared coefficient appears in Liu and Stanley’s calculation for square planes under an interchange of limits.
 
+## Note on independent work (added 16 December 2026)
+
+While this manuscript was being prepared for public archiving, Y. Shmalo independently proved the 8/7 excess-pressure law for **square** critical planes joined by a weak vertical coupling, with the amplitude represented through planar spin correlations: *The cubic Ising pressure: determinants, weakly coupled planes and a certified expansion*, Zenodo, DOI 10.5281/zenodo.25201154, deposited 14 December 2026. The present manuscript was completed on **22 November 2026** (the stage audits archived in `reviews/` are dated 21–22 November 2026). Beyond the common exponent, the present paper treats anisotropic rectangular critical planes, establishes the seventh-power anisotropy relation for the lattice amplitude with the finite enclosure `0.747017 < A_iso < 2.580`, covers every finite open-stack height, and proves the one-sided decoupling derivatives `p'_{K,±}(0) = ±m(K)²`.
+
 ## 1. The pressure and the direction of approach
 
 For spins \(\sigma_v\in\{-1,1\}\), let
