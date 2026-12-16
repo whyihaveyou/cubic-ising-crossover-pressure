@@ -1,0 +1,5 @@
+Exact four-site plus tile: linear term and odd powers 3 through 11 passed
+cap lower = 4832140629/16384000000
+T < 1.620; S < 4.043201567293022 (display only)
+floor(10^9*(endpoint^7 / certified_upper^7 - 1)) = 1004860
+PASS: A_iso < 2.580

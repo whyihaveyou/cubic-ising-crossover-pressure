@@ -1,0 +1,6 @@
+cells per axis, pair orbits, first and last weighted tail 4 36 1308140 0
+independent 4×4 cell lower sum 23723/147456000 positive labelled quadruples 312
+cells per axis, pair orbits, first and last weighted tail 10 1275 101993824452 28284
+exact four-site lower sum 10478693768450351670649/601681470390000000000000
+four-site excess floor(1e6 delta) 17415
+certified new lower endpoint and next grid index 747017 747018 scale 1000000
